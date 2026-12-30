@@ -1,5 +1,24 @@
 # Election Check Post Management System
 
+## Live demo
+
+**https://election-checkpost.onrender.com**
+
+Open it in any browser, phone or laptop. Nothing to install, no Docker, no commands.
+
+| Role | Email | Password |
+| --- | --- | --- |
+| Super Admin | `admin@ecp.gov.in` | `Admin@12345` |
+| Senior Officer | `senior@ecp.gov.in` | `Senior@12345` |
+| Supervisory Officer | `supervisor@ecp.gov.in` | `Super@12345` |
+| Check Post Officer | `officer@ecp.gov.in` | `Officer@12345` |
+
+The sign-in screen also lists all four and fills the form when you click one.
+
+The live instance runs on a free host, so the first request after a quiet spell can take up to a
+minute while it wakes. After that it is responsive. Everything below is for running the project
+yourself.
+
 A GIS-enabled command system for election-period check posts in Shivamogga district, built for the
 Code For The District hackathon (Dec 29-30, 2026).
 
