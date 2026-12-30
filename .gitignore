@@ -1,8 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+
+# Node
 node_modules/
-build/
 dist/
-coverage/
+.vite/
+
+# Uploads (keep the folder, not the files)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Editor / OS
 .DS_Store
+.vscode/
+.idea/
+
+# Logs
 *.log
-.env*
-!.env.example

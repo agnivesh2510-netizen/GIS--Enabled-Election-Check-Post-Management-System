@@ -1,6 +1,0 @@
-{
-  "name": "Shivamogga Election Check Post GIS",
-  "description": "Centralized GIS-enabled election check post, vehicle inspection, and operational monitoring system for Shivamogga District Police.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
